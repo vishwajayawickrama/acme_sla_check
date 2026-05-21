@@ -1,0 +1,6 @@
+{
+  "tool_id": "sla-check",
+  "dependency_paths": [
+    "tool/libs/sla-check-cli.jar"
+  ]
+}

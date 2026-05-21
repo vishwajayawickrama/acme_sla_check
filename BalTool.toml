@@ -1,0 +1,5 @@
+[tool]
+id = "sla-check"
+
+[[dependency]]
+path = "tool/libs/sla-check-cli.jar"
